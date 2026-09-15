@@ -24,6 +24,13 @@ Nathan Waterhouse is a design strategist and founder of Adaptive Edge (https://a
 - As Good As on Substack: personal essays on living well with Ankylosing Spondylitis
 - Medium archive: https://medium.com/@_natw
 
+## Experiments
+Working prototypes built to understand something, not to sell it. All run in the browser.
+- Systems Explorer: an interactive map for teaching systems thinking. https://adaptiveedge.uk/systems
+- Generative Ambient Music: built with his son Archie for Archie's EPQ on maths in music. Four algorithmic sound worlds. https://adaptiveedge.uk/ambientgen
+- Markov Chain Chords: from the same EPQ project. A chord generator that learns transitions from real progressions. https://adaptiveedge.uk/markov-chords
+- Mathematical Music Composer: Archie's EPQ piece. Euclidean rhythms, Fibonacci structures and human-made chords. https://adaptiveedge.uk/mathmusic
+
 ## Links
 - Website: https://nathanwaterhouse.com
 - Adaptive Edge: https://adaptiveedge.uk
