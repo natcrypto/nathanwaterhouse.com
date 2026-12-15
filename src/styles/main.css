@@ -211,6 +211,34 @@ section h2 {
   max-width: 100%;
 }
 
+/* Short bio under the Current Work card */
+.bio {
+  max-width: 640px;
+  margin-top: 2rem;
+}
+
+.bio p {
+  margin-bottom: 1rem;
+}
+
+.bio ul {
+  list-style: none;
+  margin-top: 1.5rem;
+}
+
+.bio li {
+  margin-bottom: 0.75rem;
+}
+
+.bio li a {
+  color: var(--orange);
+  font-weight: 500;
+}
+
+.bio li a:hover {
+  text-decoration: underline;
+}
+
 /* Bento Grid */
 .bento-grid {
   display: grid;

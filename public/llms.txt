@@ -1,13 +1,20 @@
 # Nathan Waterhouse
 
 ## Who
-Nathan Waterhouse is a design strategist and founder of Adaptive Edge (https://adaptiveedge.uk), a consultancy helping organisations and leaders thrive in uncertainty through systems thinking, design, and AI.
+Nathan Waterhouse is a strategy consultant and the founder of Adaptive Edge (https://adaptiveedge.uk), a UK strategy consultancy. He helps leadership teams decide where to take their business next, bring their people behind it and build the capabilities to deliver.
+
+He has spent twenty-five years working on strategy, innovation and behaviour change with global organisations. Clients include ITAB Group, Sky, Freudenberg and Sandvik Coromant.
+
+## Current work
+- ITAB Group, from selling products to becoming a strategic partner: https://adaptiveedge.uk/work/itab-strategy-transformation
+- Strategy after a merger: https://adaptiveedge.uk/approach/strategy-after-merger
+- The Adaptive Edge team: https://adaptiveedge.uk/team
 
 ## Background
-- Co-founded OpenIDEO.com (2010-2015) with Tom Hulme and Haiyan Zhang, building a 100,000+ person community tackling systemic challenges. Won the Webby award, beating Twitter.
+- Co-founded OpenIDEO.com (2010-2015) with Tom Hulme and Haiyan Zhang, building a 100,000+ person community tackling systemic challenges. Won a Webby Award, a Silver Lovie Award and the first Core77 Service Design Award in 2011.
 - Co-founded and was CEO of OI Engine (2012-2014), a white-label open innovation platform extending IDEO's value beyond consulting. Clients included HPE, British Airways, Deutsche Bank, Al Jazeera.
 - Program Lead at IDEO (2014-2017), leading Generali's large-scale innovation transformation program.
-- Organisation Design Lead at IDEO for HackFWD (2010-2011), designing a European startup incubator.
+- Organisation Design Lead at IDEO for HackFWD (2010-2011), designing a European startup incubator. Runner-up for the 2011 Core77 Service Design Award.
 - Creator of Design Improv (2007-2009), an approach to solving problems using Improv Theatre techniques. Workshops delivered for the Design Council and Hasbro. Adopted by UAL Central Saint Martins.
 - Co-creator of Collabolla (2006), a collaborative game exhibited at the V&A and Salone del Mobile.
 
@@ -35,5 +42,6 @@ Working prototypes built to understand something, not to sell it. All run in the
 - Website: https://nathanwaterhouse.com
 - Adaptive Edge: https://adaptiveedge.uk
 - LinkedIn: https://www.linkedin.com/in/nathanwaterhouse/
+- Wikidata: https://www.wikidata.org/wiki/Q142401964
 - Medium: https://medium.com/@_natw
 - Substack: https://asgoodas.substack.com
