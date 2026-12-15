@@ -47,15 +47,15 @@ certbot renew            # Actually renew
 ### HTTP → HTTPS Redirect
 All HTTP traffic is redirected to HTTPS via 301 redirect.
 
-### www redirect (PROPOSED 15 Dec 2026, NOT APPLIED)
-`www` serves a second copy of the site. To send it to the main address, add this inside the
+### www redirect (applied 15 Dec 2026)
+`www` redirects to the main address. The rule is inside the
 `*:443` virtual host in `nathanwaterhouse-ssl.conf`, after `ServerAlias`:
 ```apache
 RewriteEngine On
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^ https://nathanwaterhouse.com%{REQUEST_URI} [R=301,L]
 ```
-Back up the file first. Then run `apache2ctl configtest` and `systemctl reload apache2`.
+To change it, back up the file first. Then run `apache2ctl configtest` and `systemctl reload apache2`.
 
 ### Document Root
 `/var/www/html/nathanwaterhouse`
