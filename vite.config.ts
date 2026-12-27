@@ -7,6 +7,7 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, 'index.html'),
         background: resolve(__dirname, 'background/index.html'),
+        talkAllTogetherNow: resolve(__dirname, 'talks/all-together-now/index.html'),
       },
     },
   },

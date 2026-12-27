@@ -1009,3 +1009,42 @@ footer {
     padding: 1rem;
   }
 }
+
+/* ==================== */
+/* Talk Page */
+/* ==================== */
+
+.talk-header {
+  padding-bottom: 2.5rem;
+}
+
+.talk-header .section-number {
+  margin-bottom: 1rem;
+}
+
+.featured-info h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.02em;
+}
+
+.featured-info .talk-link {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--white);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.talk-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin: 2rem 0 4rem;
+  font-weight: 500;
+}
+
+.talk-links a:hover {
+  color: var(--orange);
+}
